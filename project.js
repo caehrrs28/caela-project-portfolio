@@ -18,8 +18,12 @@ const projects = {
     work:["Recorded the illustrative 132-finding baseline.","Enabled Windows Firewall and evaluated the resulting scan.","Configured SMB TCP ports 139 and 445 with an inbound rule.","Validated SMB and ports 80, 135, 137, 443, and 3389 with Nmap.","Ran the final Nessus validation scan.","Documented the full lab, screenshots, and analysis."],
     skills:["Firewall configuration","Operating system hardening","Validation scanning","Nmap analysis","Risk reduction","Security reporting"],
     findings:["The baseline included 10 critical, 31 high, 45 medium, 19 low and 27 informational findings.","The intermediate example decreased from 132 to 94 findings.","Final validation reported 63 findings: 2 critical, 8 high, 24 medium, 19 low and 10 informational.","This represented 69 fewer findings, or a 52.3% reduction.","Ports 139 and 445 plus the additional tested ports returned filtered."],
-    report:"Caela_Harris_Week4_Lab6_Final.pdf",
-    pages:["lab-assets/page-1.jpg","lab-assets/page-2.jpg","lab-assets/page-3.jpg","lab-assets/page-4.jpg","lab-assets/page-5.jpg","lab-assets/page-6.jpg"]
+    reports:[{
+      title:"Complete lab report",
+      pdf:"Caela_Harris_Week4_Lab6_Final.pdf",
+      pagesDir:"lab-assets",
+      pageCount:6
+    }]
   },
   "network-recon": {
     index:"03", title:"Network Reconnaissance & Port Scanning",
@@ -59,10 +63,40 @@ const projects = {
     objective:"Evaluate controls, identify compliance gaps, and recommend improvements for payment-card data protection.",
     work:["Reviewed network and access-control requirements.","Evaluated password management and data protection.","Assessed vulnerability management and system configuration.","Documented evidence and compliance gaps.","Created prioritized remediation recommendations."],
     skills:["Security auditing","Compliance reporting","Access control","Data protection","Technical writing"],
-    findings:["The audit identified areas where access, encryption, configuration, and vulnerability practices required improvement.","Compliance should be demonstrated through repeatable evidence and remediation validation."]
+    findings:["The audit identified areas where access, encryption, configuration, and vulnerability practices required improvement.","Compliance should be demonstrated through repeatable evidence and remediation validation."],
+    reports:[
+      {
+        title:"PCI DSS audit assignment",
+        pdf:"pci-audit-assets/Week3Group-redacted.pdf",
+        pagesDir:"pci-audit-assets/week3-pages",
+        pageCount:161
+      },
+      {
+        title:"SnowBe audit report",
+        pdf:"pci-audit-assets/SnowBeAuditReport-redacted.pdf",
+        pagesDir:"pci-audit-assets/snowbe-pages",
+        pageCount:8
+      }
+    ]
+  },
+  "risk-assessment": {
+    index:"07", title:"Information Security Risk Assessment",
+    summary:"A structured assessment of organizational assets, threats, vulnerabilities, likelihood, impact, and risk treatment.",
+    category:"Governance, Risk & Compliance", tools:"NIST SP 800-30, NIST CSF, ISO 31000, ISO 27005",
+    environment:"Academic financial-services case study",
+    objective:"Apply recognized risk-management frameworks to identify and prioritize information security risks for a financial organization.",
+    work:["Defined assessment scope, objectives, assets, and business context.","Identified threats, vulnerabilities, and existing safeguards.","Evaluated likelihood and impact using a repeatable risk method.","Prioritized risks and considered treatment options.","Documented recommendations and ongoing review activities."],
+    skills:["Information security risk assessment","Framework analysis","Threat and vulnerability identification","Risk prioritization","Governance documentation"],
+    findings:["The assessment compared NIST and ISO guidance for a hybrid financial-services environment.","Risk scoring supports consistent prioritization when paired with business impact and asset context.","The assessment emphasizes ownership, treatment decisions, documentation, and periodic review."],
+    reports:[{
+      title:"Complete risk assessment",
+      pdf:"risk-assessment-assets/Group4_A1.8-2-redacted.pdf",
+      pagesDir:"risk-assessment-assets/pages",
+      pageCount:55
+    }]
   },
   cmmc: {
-    index:"07", title:"Security Maturity Assessment",
+    index:"08", title:"Security Maturity Assessment",
     summary:"CMMC-based evaluation of security maturity and risk-based improvement priorities.",
     category:"Governance, Risk & Compliance", tools:"CMMC, Maturity and Importance Ratings",
     environment:"Simulated organization",
@@ -72,7 +106,7 @@ const projects = {
     findings:["Maturity assessments convert broad security gaps into actionable priorities.","The highest-value improvements combined high organizational importance with weak maturity."]
   },
   "secure-sdlc": {
-    index:"08", title:"Secure System Development Life Cycle",
+    index:"09", title:"Secure System Development Life Cycle",
     summary:"Security planning across system development, implementation, operation, maintenance, and retirement.",
     category:"Secure Engineering", tools:"NIST SP 800-160, NIST SSDF, Microsoft SDL",
     environment:"Academic system lifecycle project",
@@ -82,7 +116,7 @@ const projects = {
     findings:["Security is most effective when included from planning through retirement.","Requirements, validation, and ownership should be documented for each lifecycle phase."]
   },
   policy: {
-    index:"09", title:"Security Policy Development",
+    index:"10", title:"Security Policy Development",
     summary:"Creation of organizational security policy documentation for access, governance, and compliance.",
     category:"Governance & Policy", tools:"Security Documentation, Business Policy Templates",
     environment:"Simulated business environment",
@@ -92,7 +126,7 @@ const projects = {
     findings:["Policies are effective only when they are communicated, owned, measurable, and supported by technical controls."]
   },
   osint: {
-    index:"10", title:"Open-Source Intelligence Research",
+    index:"11", title:"Open-Source Intelligence Research",
     summary:"Use of publicly available sources to support defensive security analysis and authorized assessments.",
     category:"Threat Intelligence", tools:"VirusTotal, Shodan, Have I Been Pwned, OSINT Framework",
     environment:"Public-source defensive research",
@@ -102,7 +136,7 @@ const projects = {
     findings:["Public information can support defensive decisions but requires validation.","Source context and collection scope should be documented to avoid false conclusions."]
   },
   "virtual-lab": {
-    index:"11", title:"Virtual Cybersecurity Lab",
+    index:"12", title:"Virtual Cybersecurity Lab",
     summary:"A Proxmox-based environment for vulnerability, network, exploit, and system security exercises.",
     category:"Virtualization & Lab Operations", tools:"Proxmox, Kali Linux, Windows 7, Metasploitable, Nessus",
     environment:"Isolated virtual lab",
@@ -112,7 +146,7 @@ const projects = {
     findings:["Repeatable snapshots and network isolation improved test reliability.","Documented configuration and validation steps reduced troubleshooting time."]
   },
   hammercorp: {
-    index:"12", title:"OWASP ZAP, Privacy & SSL/TLS Assessment",
+    index:"13", title:"OWASP ZAP, Privacy & SSL/TLS Assessment",
     summary:"Web application, privacy, customer data, FTP, and TLS assessment of the HammerCorp eCommerce environment.",
     category:"Web Security & Privacy", tools:"OWASP ZAP, Qualys SSL Labs, badssl.com",
     environment:"HammerCorp lab / Amazon.com external review",
@@ -120,8 +154,12 @@ const projects = {
     work:["Ran OWASP ZAP against the HammerCorp eCommerce server.","Reviewed medium, low, and informational findings.","Assessed HammerCorp HTTP, FTP, password, and privacy controls.","Reviewed customer and credit-card data exposure.","Analyzed badssl.com and Amazon.com with Qualys SSL Labs.","Produced recommendations and a final lab write-up."],
     skills:["OWASP ZAP","Web security","Privacy assessment","PCI DSS awareness","TLS analysis","Risk reporting"],
     findings:["OWASP ZAP found 0 high-risk vulnerabilities.","Medium findings: missing anti-CSRF tokens, missing CSP, and an outdated jQuery library.","Low findings: cookie flags and attributes, missing headers, timestamp disclosure, URL disclosure, and session behavior.","The website used HTTP, offered a weak 3–20-character password requirement, and exposed files through anonymous FTP.","Amazon.com received a B grade for TLS 1.0/1.1 support and missing HSTS; badssl.com demonstrated TLS_FALLBACK_SCSV downgrade prevention."],
-    report:"Caela_HarrisLab2.1.pdf",
-    pages:["lab2-assets/page-1.jpg","lab2-assets/page-2.jpg","lab2-assets/page-3.jpg","lab2-assets/page-4.jpg","lab2-assets/page-5.jpg","lab2-assets/page-6.jpg","lab2-assets/page-7.jpg","lab2-assets/page-8.jpg","lab2-assets/page-9.jpg"]
+    reports:[{
+      title:"Complete lab report",
+      pdf:"Caela_HarrisLab2.1.pdf",
+      pagesDir:"lab2-assets",
+      pageCount:9
+    }]
   }
 };
 
@@ -161,13 +199,48 @@ document.querySelector("#previous-project strong").textContent = previous.title;
 document.getElementById("next-project").href = `project.html?id=${ids[Math.min(ids.length - 1, position + 1)]}`;
 document.querySelector("#next-project strong").textContent = next.title;
 
-if (project.report) {
-  const report = document.getElementById("detail-report");
-  report.hidden = false;
-  const download = document.getElementById("report-download");
-  download.href = project.report;
-  document.getElementById("report-frame").src = `${project.report}#view=FitH`;
-  document.getElementById("detail-pages").innerHTML = project.pages.map((page, index) =>
-    `<a href="${page}" target="_blank" rel="noopener"><img src="${page}" alt="${project.title} report page ${index + 1}" /><span>${String(index + 1).padStart(2, "0")} / Report page</span></a>`
-  ).join("");
+if (project.reports) {
+  const section = document.getElementById("detail-reports");
+  const container = document.getElementById("detail-reports-content");
+  section.hidden = false;
+
+  project.reports.forEach(reportData => {
+    const report = document.createElement("article");
+    report.className = "detail-report";
+
+    const heading = document.createElement("div");
+    heading.className = "detail-report-heading";
+    const title = document.createElement("h3");
+    title.textContent = reportData.title;
+    const download = document.createElement("a");
+    download.href = reportData.pdf;
+    download.download = "";
+    download.textContent = "Download PDF ↓";
+    heading.append(title, download);
+
+    const frame = document.createElement("iframe");
+    frame.title = reportData.title;
+    frame.src = `${reportData.pdf}#view=FitH`;
+
+    const pages = document.createElement("div");
+    pages.className = "detail-pages";
+    for (let pageNumber = 1; pageNumber <= reportData.pageCount; pageNumber += 1) {
+      const page = `${reportData.pagesDir}/page-${pageNumber}.jpg`;
+      const link = document.createElement("a");
+      link.href = page;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      const image = document.createElement("img");
+      image.src = page;
+      image.alt = `${reportData.title}, page ${pageNumber}`;
+      image.loading = "lazy";
+      const caption = document.createElement("span");
+      caption.textContent = `${String(pageNumber).padStart(2, "0")} / Report page`;
+      link.append(image, caption);
+      pages.append(link);
+    }
+
+    report.append(heading, frame, pages);
+    container.append(report);
+  });
 }
