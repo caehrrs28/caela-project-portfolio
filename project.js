@@ -25,7 +25,7 @@ const projects = {
       pageCount:6
     },{
       title:"Week 4 lab report",
-      pdf:"project-reports/Caela_Harris_Week4-portfolio.pdf"
+      pdf:"project-reports/Caela_Harris_Week4.pdf"
     }]
   },
   "network-recon": {
@@ -70,13 +70,13 @@ const projects = {
     reports:[
       {
         title:"PCI DSS audit assignment",
-        pdf:"pci-audit-assets/Week3Group-redacted.pdf",
+        pdf:"pci-audit-assets/Week3Group.pdf",
         pagesDir:"pci-audit-assets/week3-pages",
         pageCount:161
       },
       {
         title:"SnowBe audit report",
-        pdf:"pci-audit-assets/SnowBeAuditReport-redacted.pdf",
+        pdf:"pci-audit-assets/SnowBeAuditReport.pdf",
         pagesDir:"pci-audit-assets/snowbe-pages",
         pageCount:8
       }
@@ -93,7 +93,7 @@ const projects = {
     findings:["The assessment compared NIST and ISO guidance for a hybrid financial-services environment.","Risk scoring supports consistent prioritization when paired with business impact and asset context.","The assessment emphasizes ownership, treatment decisions, documentation, and periodic review."],
     reports:[{
       title:"Complete risk assessment",
-      pdf:"risk-assessment-assets/Group4_A1.8-2-redacted.pdf",
+      pdf:"risk-assessment-assets/Group4_A1.8-2.pdf",
       pagesDir:"risk-assessment-assets/pages",
       pageCount:55
     }]
@@ -172,8 +172,8 @@ const projects = {
     objective:"Build familiarity with Linux navigation, files, permissions, processes, and secure remote access.",
     work:["Practiced command-line navigation and file inspection.","Used standard shell tools to locate and interpret files.","Reviewed permissions and process behavior.","Applied SSH concepts in a learning environment."],
     skills:["Linux administration","Command-line troubleshooting","File permissions","SSH fundamentals"],
-    findings:["The published report has credential-bearing pages removed; challenge passwords and private keys are not included."],
-    reports:[{title:"Public summary (credentials removed)",pdf:"project-reports/Caela_Harris_lab1-portfolio.pdf"}]
+    findings:["The report documents Linux navigation, file inspection, permissions, and SSH practice."],
+    reports:[{title:"Complete Linux lab report",pdf:"project-reports/Caela_Harris_lab1.pdf"}]
   },
   "docker-installation": {
     index:"15", title:"Docker Runtime & Service Lab",
@@ -184,7 +184,7 @@ const projects = {
     work:["Reviewed Docker installation and runtime steps.","Practiced starting and managing containers.","Documented verification and troubleshooting."],
     skills:["Docker fundamentals","Linux administration","Service management"],
     findings:["Container runtime checks help confirm that services are installed and operating as expected."],
-    reports:[{title:"Docker runtime lab",pdf:"project-reports/Caela-labactivity4.5-portfolio.pdf"}]
+    reports:[{title:"Docker runtime lab",pdf:"project-reports/Caela-labactivity4.5.pdf"}]
   },
   "docker-applications": {
     index:"16", title:"Docker Application Deployment",
@@ -194,8 +194,8 @@ const projects = {
     objective:"Explore containerized application setup and document the deployment workflow.",
     work:["Reviewed application container setup.","Practiced service configuration and validation.","Recorded the lab workflow and results."],
     skills:["Container deployment","Application configuration","Service validation"],
-    findings:["The public report has pages with setup credentials removed."],
-    reports:[{title:"Docker application lab",pdf:"project-reports/CaelaHarris_act4-4docker-portfolio.pdf"}]
+    findings:["The report documents Docker application setup and operational verification."],
+    reports:[{title:"Docker application lab",pdf:"project-reports/CaelaHarris_act4-4docker.pdf"}]
   },
   "docker-storage": {
     index:"17", title:"Docker Storage & Networking",
@@ -205,8 +205,8 @@ const projects = {
     objective:"Understand how container storage and network configuration support application services.",
     work:["Reviewed Docker storage and network options.","Practiced container connectivity and persistent-data concepts.","Documented configuration observations."],
     skills:["Container networking","Storage fundamentals","Linux troubleshooting"],
-    findings:["Sensitive configuration details have been removed from the published report."],
-    reports:[{title:"Docker storage and networking lab",pdf:"project-reports/Caelaactivity4.6-portfolio.pdf"}]
+    findings:["The report documents Docker storage and networking concepts."],
+    reports:[{title:"Docker storage and networking lab",pdf:"project-reports/Caelaactivity4.6.pdf"}]
   },
   "python-review": {
     index:"18", title:"Python Learning Review",
@@ -217,7 +217,7 @@ const projects = {
     work:["Reviewed core language concepts.","Practiced reading and writing Python code.","Recorded learning outcomes and areas for continued practice."],
     skills:["Python fundamentals","Programming logic","Technical learning"],
     findings:["The review documents foundational practice and continued learning goals."],
-    reports:[{title:"Python review",pdf:"project-reports/CaelaHarris_python6review-portfolio.pdf"}]
+    reports:[{title:"Python review",pdf:"project-reports/CaelaHarris_python6review.pdf"}]
   },
   "windows-powershell": {
     index:"19", title:"Windows PowerShell Lab",
@@ -228,7 +228,7 @@ const projects = {
     work:["Reviewed PowerShell command usage.","Practiced common administrative tasks.","Documented command-line observations."],
     skills:["PowerShell fundamentals","Windows administration","Command-line troubleshooting"],
     findings:["PowerShell provides a repeatable interface for common administrative tasks."],
-    reports:[{title:"Windows PowerShell lab",pdf:"project-reports/CaelaHarris-act3-9Windowspowershell-portfolio.pdf"}]
+    reports:[{title:"Windows PowerShell lab",pdf:"project-reports/CaelaHarris-act3-9Windowspowershell.pdf"}]
   },
   "package-management": {
     index:"20", title:"Linux Package Management",
@@ -239,7 +239,7 @@ const projects = {
     work:["Reviewed package manager commands and repositories.","Practiced software installation and package maintenance.","Documented package management concepts."],
     skills:["Linux administration","Software installation","Command-line operations"],
     findings:["Package managers support consistent software installation and update workflows."],
-    reports:[{title:"Package manager lab",pdf:"project-reports/HarrisCaela_Act1-6PackageManagers-portfolio.pdf"}]
+    reports:[{title:"Package manager lab",pdf:"project-reports/HarrisCaela_Act1-6PackageManagers.pdf"}]
   },
   "ansible-inventory": {
     index:"21", title:"Ansible Inventory & Automation",
@@ -249,8 +249,8 @@ const projects = {
     objective:"Practice organizing managed hosts and validating automation connectivity.",
     work:["Reviewed Ansible inventory structure.","Configured and validated lab connectivity.","Documented automation setup and troubleshooting."],
     skills:["Ansible fundamentals","Configuration management","Linux administration","Automation"],
-    findings:["Published pages containing host details have been removed."],
-    reports:[{title:"Ansible inventory lab",pdf:"project-reports/Harris_Caela_act3-7AnsibleInventory-portfolio.pdf"}]
+    findings:["The report documents Ansible inventory structure and connectivity validation."],
+    reports:[{title:"Ansible inventory lab",pdf:"project-reports/Harris_Caela_act3-7AnsibleInventory.pdf"}]
   },
   "azure-networking": {
     index:"22", title:"Azure Virtual Networking",
@@ -260,8 +260,8 @@ const projects = {
     objective:"Explore core cloud networking components and their role in connecting and distributing application traffic.",
     work:["Reviewed virtual network and virtual machine configuration.","Explored load-balancing concepts.","Documented cloud networking workflow."],
     skills:["Cloud fundamentals","Virtual networking","Infrastructure documentation"],
-    findings:["Account and infrastructure identifiers have been removed from the public report."],
-    reports:[{title:"Azure networking lab",pdf:"project-reports/harriscactivity3.4-portfolio.pdf"}]
+    findings:["The report documents Azure virtual networking and load-balancing concepts."],
+    reports:[{title:"Azure networking lab",pdf:"project-reports/harriscactivity3.4.pdf"}]
   },
   "azure-static-website": {
     index:"23", title:"Azure Storage Static Website",
@@ -271,8 +271,8 @@ const projects = {
     objective:"Practice enabling static website hosting and reviewing storage-account configuration.",
     work:["Configured a storage account for static website hosting.","Reviewed website content and endpoint setup.","Documented the configuration workflow."],
     skills:["Cloud storage","Static website hosting","Azure fundamentals"],
-    findings:["Sensitive account and subscription details have been removed from the published report."],
-    reports:[{title:"Azure storage static website lab",pdf:"project-reports/HarrisCActivity3.5-portfolio.pdf"}]
+    findings:["The report documents Azure Storage static website configuration."],
+    reports:[{title:"Azure storage static website lab",pdf:"project-reports/HarrisCActivity3.5.pdf"}]
   },
   "network-design": {
     index:"24", title:"Law Firm Network Design",
@@ -282,8 +282,8 @@ const projects = {
     objective:"Plan a structured network design aligned with business roles and operational needs.",
     work:["Reviewed organizational networking requirements.","Planned network components and addressing.","Documented implementation considerations and project requirements."],
     skills:["Network design","IP addressing fundamentals","Requirements analysis","Technical documentation"],
-    findings:["Addressing and identifying details have been removed from selected report pages before publication."],
-    reports:[{title:"Network design project report",pdf:"project-reports/ITE119ProjectReport.CAELAHARRIS-portfolio.pdf"}]
+    findings:["The report documents the law-firm network requirements and implementation plan."],
+    reports:[{title:"Network design project report",pdf:"project-reports/ITE119ProjectReport.CAELAHARRIS.pdf"}]
   },
   "ldap-nextcloud": {
     index:"25", title:"LDAP Integration with Nextcloud",
@@ -293,8 +293,8 @@ const projects = {
     objective:"Explore centralized authentication and directory integration for a collaboration platform.",
     work:["Reviewed directory-service authentication concepts.","Configured the integration workflow.","Documented validation and troubleshooting."],
     skills:["LDAP fundamentals","Identity integration","Authentication troubleshooting"],
-    findings:["Sensitive authentication details have been removed from the published report."],
-    reports:[{title:"LDAP and Nextcloud integration lab",pdf:"project-reports/LDAPIntegration-portfolio.pdf"}]
+    findings:["The report documents LDAP and Nextcloud directory integration."],
+    reports:[{title:"LDAP and Nextcloud integration lab",pdf:"project-reports/LDAPIntegration.pdf"}]
   },
   "security-plan": {
     index:"26", title:"Organizational Security Plan",
@@ -304,8 +304,8 @@ const projects = {
     objective:"Develop a practical security plan that defines governance, roles, and organizational safeguards.",
     work:["Reviewed organizational security needs.","Developed policy and governance recommendations.","Documented responsibilities and risk-management practices."],
     skills:["Security policy","Governance","Risk management","Technical writing"],
-    findings:["Sensitive pages have been removed from the public copy."],
-    reports:[{title:"Security plan project",pdf:"project-reports/Group2_Security_Plan_week4-portfolio.pdf"}]
+    findings:["The report documents governance, responsibilities, and organizational safeguards."],
+    reports:[{title:"Security plan project",pdf:"project-reports/Group2_Security_Plan_week4.pdf"}]
   },
   "bsimm-assessment": {
     index:"27", title:"BSIMM13 Application Security Assessment",
@@ -316,7 +316,7 @@ const projects = {
     work:["Reviewed application security framework practices.","Evaluated maturity themes and activities.","Documented assessment observations."],
     skills:["Application security","Maturity assessment","Framework analysis","Technical reporting"],
     findings:["The assessment organizes security practices into a structured maturity review."],
-    reports:[{title:"BSIMM13 assessment",pdf:"project-reports/HarrisCaela_week2-portfolio.pdf"}]
+    reports:[{title:"BSIMM13 assessment",pdf:"project-reports/HarrisCaela_week2.pdf"}]
   },
   "threat-protection-week4": {
     index:"28", title:"Threat Protection Week 4 Lab",
@@ -326,8 +326,8 @@ const projects = {
     objective:"Document threat-protection learning activities and security assessment observations.",
     work:["Completed the assigned threat-protection activities.","Recorded observations and learning outcomes.","Prepared a concise lab report."],
     skills:["Security fundamentals","Assessment documentation","Technical communication"],
-    findings:["A page containing identifying information has been removed from the public copy."],
-    reports:[{title:"Week 4 lab report",pdf:"project-reports/Caela_Harris_Week4-portfolio.pdf"}]
+    findings:["The report documents threat-protection concepts and lab learning outcomes."],
+    reports:[{title:"Week 4 lab report",pdf:"project-reports/Caela_Harris_Week4.pdf"}]
   }
 };
 
