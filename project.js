@@ -13,7 +13,7 @@ const projects = {
     index:"02", title:"Windows 7 Remediation Scanning",
     summary:"Remediation validation assessing how Windows Firewall restrictions affect Nessus findings and network exposure.",
     category:"Vulnerability Management & Hardening", tools:"Nessus, Nmap, Kali Linux, Windows 7",
-    environment:"Proxmox / 172.16.1.111",
+    environment:"Isolated virtual lab",
     objective:"Measure changes in vulnerability exposure after applying firewall controls and validate SMB and additional TCP ports.",
     work:["Recorded the illustrative 132-finding baseline.","Enabled Windows Firewall and evaluated the resulting scan.","Configured SMB TCP ports 139 and 445 with an inbound rule.","Validated SMB and ports 80, 135, 137, 443, and 3389 with Nmap.","Ran the final Nessus validation scan.","Documented the full lab, screenshots, and analysis."],
     skills:["Firewall configuration","Operating system hardening","Validation scanning","Nmap analysis","Risk reduction","Security reporting"],
@@ -23,6 +23,9 @@ const projects = {
       pdf:"Caela_Harris_Week4_Lab6_Final.pdf",
       pagesDir:"lab-assets",
       pageCount:6
+    },{
+      title:"Week 4 lab report",
+      pdf:"project-reports/Caela_Harris_Week4-portfolio.pdf"
     }]
   },
   "network-recon": {
@@ -160,6 +163,171 @@ const projects = {
       pagesDir:"lab2-assets",
       pageCount:9
     }]
+  },
+  "linux-bandit": {
+    index:"14", title:"Linux Command-Line Security Lab",
+    summary:"Linux command-line and SSH practice in a controlled, educational challenge environment.",
+    category:"Linux Security", tools:"Linux, SSH, Shell Utilities",
+    environment:"Authorized educational lab",
+    objective:"Build familiarity with Linux navigation, files, permissions, processes, and secure remote access.",
+    work:["Practiced command-line navigation and file inspection.","Used standard shell tools to locate and interpret files.","Reviewed permissions and process behavior.","Applied SSH concepts in a learning environment."],
+    skills:["Linux administration","Command-line troubleshooting","File permissions","SSH fundamentals"],
+    findings:["The published report has credential-bearing pages removed; challenge passwords and private keys are not included."],
+    reports:[{title:"Public summary (credentials removed)",pdf:"project-reports/Caela_Harris_lab1-portfolio.pdf"}]
+  },
+  "docker-installation": {
+    index:"15", title:"Docker Runtime & Service Lab",
+    summary:"Hands-on Docker installation and runtime practice for containerized services.",
+    category:"Containers & IT Operations", tools:"Docker, Linux",
+    environment:"Educational virtual lab",
+    objective:"Practice Docker setup, service operation, and basic container workflows.",
+    work:["Reviewed Docker installation and runtime steps.","Practiced starting and managing containers.","Documented verification and troubleshooting."],
+    skills:["Docker fundamentals","Linux administration","Service management"],
+    findings:["Container runtime checks help confirm that services are installed and operating as expected."],
+    reports:[{title:"Docker runtime lab",pdf:"project-reports/Caela-labactivity4.5-portfolio.pdf"}]
+  },
+  "docker-applications": {
+    index:"16", title:"Docker Application Deployment",
+    summary:"Container-based application deployment and service configuration in an isolated learning environment.",
+    category:"Containers & IT Operations", tools:"Docker, Linux",
+    environment:"Educational virtual lab",
+    objective:"Explore containerized application setup and document the deployment workflow.",
+    work:["Reviewed application container setup.","Practiced service configuration and validation.","Recorded the lab workflow and results."],
+    skills:["Container deployment","Application configuration","Service validation"],
+    findings:["The public report has pages with setup credentials removed."],
+    reports:[{title:"Docker application lab",pdf:"project-reports/CaelaHarris_act4-4docker-portfolio.pdf"}]
+  },
+  "docker-storage": {
+    index:"17", title:"Docker Storage & Networking",
+    summary:"Exploration of container storage and networking concepts through practical Docker exercises.",
+    category:"Containers & Networking", tools:"Docker, Linux",
+    environment:"Educational virtual lab",
+    objective:"Understand how container storage and network configuration support application services.",
+    work:["Reviewed Docker storage and network options.","Practiced container connectivity and persistent-data concepts.","Documented configuration observations."],
+    skills:["Container networking","Storage fundamentals","Linux troubleshooting"],
+    findings:["Sensitive configuration details have been removed from the published report."],
+    reports:[{title:"Docker storage and networking lab",pdf:"project-reports/Caelaactivity4.6-portfolio.pdf"}]
+  },
+  "python-review": {
+    index:"18", title:"Python Learning Review",
+    summary:"Review of Python fundamentals and programming concepts through guided exercises.",
+    category:"Programming Fundamentals", tools:"Python",
+    environment:"Educational lab",
+    objective:"Strengthen introductory Python knowledge and apply core programming concepts.",
+    work:["Reviewed core language concepts.","Practiced reading and writing Python code.","Recorded learning outcomes and areas for continued practice."],
+    skills:["Python fundamentals","Programming logic","Technical learning"],
+    findings:["The review documents foundational practice and continued learning goals."],
+    reports:[{title:"Python review",pdf:"project-reports/CaelaHarris_python6review-portfolio.pdf"}]
+  },
+  "windows-powershell": {
+    index:"19", title:"Windows PowerShell Lab",
+    summary:"Introduction to Windows PowerShell for command-line administration and system tasks.",
+    category:"Windows Administration", tools:"Windows PowerShell",
+    environment:"Windows educational lab",
+    objective:"Practice PowerShell commands and understand their role in Windows system administration.",
+    work:["Reviewed PowerShell command usage.","Practiced common administrative tasks.","Documented command-line observations."],
+    skills:["PowerShell fundamentals","Windows administration","Command-line troubleshooting"],
+    findings:["PowerShell provides a repeatable interface for common administrative tasks."],
+    reports:[{title:"Windows PowerShell lab",pdf:"project-reports/CaelaHarris-act3-9Windowspowershell-portfolio.pdf"}]
+  },
+  "package-management": {
+    index:"20", title:"Linux Package Management",
+    summary:"Practice with software package managers and package installation workflows.",
+    category:"Linux Administration", tools:"Linux Package Managers",
+    environment:"Educational virtual lab",
+    objective:"Understand package manager workflows for installing and maintaining software.",
+    work:["Reviewed package manager commands and repositories.","Practiced software installation and package maintenance.","Documented package management concepts."],
+    skills:["Linux administration","Software installation","Command-line operations"],
+    findings:["Package managers support consistent software installation and update workflows."],
+    reports:[{title:"Package manager lab",pdf:"project-reports/HarrisCaela_Act1-6PackageManagers-portfolio.pdf"}]
+  },
+  "ansible-inventory": {
+    index:"21", title:"Ansible Inventory & Automation",
+    summary:"Configuration-management lab covering Ansible inventory, SSH connectivity, and repeatable administration.",
+    category:"Automation & Systems Administration", tools:"Ansible, Linux, SSH",
+    environment:"Authorized virtual lab",
+    objective:"Practice organizing managed hosts and validating automation connectivity.",
+    work:["Reviewed Ansible inventory structure.","Configured and validated lab connectivity.","Documented automation setup and troubleshooting."],
+    skills:["Ansible fundamentals","Configuration management","Linux administration","Automation"],
+    findings:["Published pages containing host details have been removed."],
+    reports:[{title:"Ansible inventory lab",pdf:"project-reports/Harris_Caela_act3-7AnsibleInventory-portfolio.pdf"}]
+  },
+  "azure-networking": {
+    index:"22", title:"Azure Virtual Networking",
+    summary:"Cloud infrastructure lab covering virtual machines, networking, and load-balancing concepts.",
+    category:"Cloud Infrastructure", tools:"Microsoft Azure, Virtual Networking",
+    environment:"Azure educational lab",
+    objective:"Explore core cloud networking components and their role in connecting and distributing application traffic.",
+    work:["Reviewed virtual network and virtual machine configuration.","Explored load-balancing concepts.","Documented cloud networking workflow."],
+    skills:["Cloud fundamentals","Virtual networking","Infrastructure documentation"],
+    findings:["Account and infrastructure identifiers have been removed from the public report."],
+    reports:[{title:"Azure networking lab",pdf:"project-reports/harriscactivity3.4-portfolio.pdf"}]
+  },
+  "azure-static-website": {
+    index:"23", title:"Azure Storage Static Website",
+    summary:"Configuration of a cloud storage account and static website hosting.",
+    category:"Cloud Storage & Web Hosting", tools:"Microsoft Azure Storage",
+    environment:"Azure educational lab",
+    objective:"Practice enabling static website hosting and reviewing storage-account configuration.",
+    work:["Configured a storage account for static website hosting.","Reviewed website content and endpoint setup.","Documented the configuration workflow."],
+    skills:["Cloud storage","Static website hosting","Azure fundamentals"],
+    findings:["Sensitive account and subscription details have been removed from the published report."],
+    reports:[{title:"Azure storage static website lab",pdf:"project-reports/HarrisCActivity3.5-portfolio.pdf"}]
+  },
+  "network-design": {
+    index:"24", title:"Law Firm Network Design",
+    summary:"Network planning project for a law-firm environment, including infrastructure requirements and implementation planning.",
+    category:"Network Design", tools:"TCP/IP, Network Planning",
+    environment:"Academic business-network project",
+    objective:"Plan a structured network design aligned with business roles and operational needs.",
+    work:["Reviewed organizational networking requirements.","Planned network components and addressing.","Documented implementation considerations and project requirements."],
+    skills:["Network design","IP addressing fundamentals","Requirements analysis","Technical documentation"],
+    findings:["Addressing and identifying details have been removed from selected report pages before publication."],
+    reports:[{title:"Network design project report",pdf:"project-reports/ITE119ProjectReport.CAELAHARRIS-portfolio.pdf"}]
+  },
+  "ldap-nextcloud": {
+    index:"25", title:"LDAP Integration with Nextcloud",
+    summary:"Directory-service integration lab connecting Nextcloud authentication with LDAP.",
+    category:"Identity & Access Management", tools:"LDAP, Nextcloud, Active Directory",
+    environment:"Educational directory-services lab",
+    objective:"Explore centralized authentication and directory integration for a collaboration platform.",
+    work:["Reviewed directory-service authentication concepts.","Configured the integration workflow.","Documented validation and troubleshooting."],
+    skills:["LDAP fundamentals","Identity integration","Authentication troubleshooting"],
+    findings:["Sensitive authentication details have been removed from the published report."],
+    reports:[{title:"LDAP and Nextcloud integration lab",pdf:"project-reports/LDAPIntegration-portfolio.pdf"}]
+  },
+  "security-plan": {
+    index:"26", title:"Organizational Security Plan",
+    summary:"Group project developing a security plan with policies, responsibilities, and risk-management practices.",
+    category:"Governance, Risk & Compliance", tools:"Security Policy, Risk Management",
+    environment:"Academic organization case study",
+    objective:"Develop a practical security plan that defines governance, roles, and organizational safeguards.",
+    work:["Reviewed organizational security needs.","Developed policy and governance recommendations.","Documented responsibilities and risk-management practices."],
+    skills:["Security policy","Governance","Risk management","Technical writing"],
+    findings:["Sensitive pages have been removed from the public copy."],
+    reports:[{title:"Security plan project",pdf:"project-reports/Group2_Security_Plan_week4-portfolio.pdf"}]
+  },
+  "bsimm-assessment": {
+    index:"27", title:"BSIMM13 Application Security Assessment",
+    summary:"Assessment of application security practices using the BSIMM13 framework.",
+    category:"Application Security & Maturity", tools:"BSIMM13",
+    environment:"Academic application-security assessment",
+    objective:"Use a recognized maturity framework to review and organize application security practices.",
+    work:["Reviewed application security framework practices.","Evaluated maturity themes and activities.","Documented assessment observations."],
+    skills:["Application security","Maturity assessment","Framework analysis","Technical reporting"],
+    findings:["The assessment organizes security practices into a structured maturity review."],
+    reports:[{title:"BSIMM13 assessment",pdf:"project-reports/HarrisCaela_week2-portfolio.pdf"}]
+  },
+  "threat-protection-week4": {
+    index:"28", title:"Threat Protection Week 4 Lab",
+    summary:"Cybersecurity lab report documenting threat-protection concepts and hands-on learning.",
+    category:"Threat Protection & Testing", tools:"Security Assessment Tools",
+    environment:"Authorized educational lab",
+    objective:"Document threat-protection learning activities and security assessment observations.",
+    work:["Completed the assigned threat-protection activities.","Recorded observations and learning outcomes.","Prepared a concise lab report."],
+    skills:["Security fundamentals","Assessment documentation","Technical communication"],
+    findings:["A page containing identifying information has been removed from the public copy."],
+    reports:[{title:"Week 4 lab report",pdf:"project-reports/Caela_Harris_Week4-portfolio.pdf"}]
   }
 };
 
